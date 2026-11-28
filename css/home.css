@@ -150,3 +150,10 @@
 #section1,#section2{
 	background-color: var(--secondary-color);
 }
+#state{
+	margin: 20px;
+	margin-bottom: 30px;
+}
+#para{
+	padding: 0 70px 0 70px;
+}
