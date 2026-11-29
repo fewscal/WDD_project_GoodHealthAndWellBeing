@@ -1,5 +1,15 @@
 h1{
 	color: #1a3300;
+	font-weight: bold;
+}
+h2{
+	font-weight: bold;
+}
+h4{
+	font-weight: bold;
+}
+.headers{
+	margin-bottom: 20px;
 }
 .container{
 	max-width: 1140px;       
@@ -35,7 +45,6 @@ h1{
     padding: 0 20px;
 	text-align: center;
 }
-
 .welcoming h2 {
   top: 48px; /* Khoảng cách từ mép trên banner xuống tiêu đề */
 }
@@ -103,10 +112,8 @@ h1{
     grid-column: 1 / -1;
     margin-bottom: 0.5rem;
 }
-.pillar-card { 
-    padding: 0;
-    display: flex;
-    flex-direction: column;
+#first, #second, #third{
+	padding-left: 30px;
 }
 .pictures {
     width: 100%;
@@ -154,6 +161,12 @@ h1{
     }
 }
 
+#section5{
+	padding-top: 20px;
+}
+#fact{
+	padding-top: 40px;
+}
 #section6 {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -197,9 +210,21 @@ h1{
 	margin: 20px;
 	margin-bottom: 30px;
 }
-#para{
+.para{
 	padding: 0 70px 0 70px;
 }
 #image{
 	width: 100%;
+}
+.smallcap{
+	margin: 20px 0 0 70px;
+	font-size: 14px;
+	text-align: center;
+}
+a{
+	text-decoration: none;
+	color: #1b6b3a;
+}
+a:hover {
+    color: #114726;
 }

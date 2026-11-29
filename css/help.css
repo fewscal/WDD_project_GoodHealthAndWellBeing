@@ -1,0 +1,182 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.heading {
+  margin-bottom: 40px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid;
+  text-align: center;
+  padding-top: 30px;
+}
+
+.h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+#introduction {
+  color: ;
+  max-width: 900px;
+  font-size: 1.05rem;
+  padding-left: 200px;
+  padding-top: 15px;
+}
+#section1 {
+  margin-bottom: 60px;
+}
+.intro {
+  margin-bottom: 24px;
+}
+.intro h2 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+.intro p {
+  color: ;
+}
+.form1 {
+  background-color: #fbf9f8;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 35px;
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr; /* Chia 2 cột: Trái nhập liệu, Phải kết quả */
+  gap: 35px;
+  align-items: stretch;
+}
+
+#calculator h4 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+#calculator > p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+/* Grid 2 cột bên trong form BMI theo wireframe */
+.bmi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.bmi-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bmi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bmi-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+/* Radio buttons (Sex) */
+.bmi-group {
+  display: flex;
+  gap: 12px;
+}
+
+.bmi-group label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.bmi-group label:has(input:checked) {
+  border-color: var(--text-dark);
+  font-weight: 600;
+  background-color: #fff;
+}
+
+/* Input & Select chung cho cả trang */
+input[type="number"],
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-card);
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary-coral);
+}
+
+/* Nút bấm Calculate BMI */
+.bmi-actions {
+  margin-top: 26px;
+}
+
+#subButton,
+.submit-container button {
+  width: 100%;
+  padding: 14px 24px;
+  background-color: var(--primary-coral);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+#subButton:hover,
+.submit-container button:hover {
+  background-color: var(--primary-hover);
+}
+
+#subButton:active,
+.submit-container button:active {
+  transform: scale(0.99);
+}
+: 1 / -1;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+#section2 p {
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+#section2 img {
+  width: 100%;
+  max-width: 280px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background-color: #eae5e1;
+  justify-self: end;
+}
