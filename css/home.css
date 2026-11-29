@@ -1,3 +1,6 @@
+h1{
+	color: #1a3300;
+}
 .container{
 	max-width: 1140px;       
     margin: 0 auto;          
@@ -43,7 +46,7 @@
 }
 .awareness {
     width: 100%;
-    background-color: var(--secondary-color); 
+    background-color: #264c00; 
     padding: 36px 0;
     margin-bottom: 24px;
 	color: white;
@@ -89,26 +92,68 @@
         height: 220px;
     }
 }
+
 #section4 {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* Chia 3 cột đều nhau */
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
     margin: 4rem 0;
 }
-
 #section4 h4 {
-    grid-column: 1 / -1; /* Tiêu đề h4 trải dài hết cả 3 cột */
-    margin-bottom: 1rem;
+    grid-column: 1 / -1;
+    margin-bottom: 0.5rem;
 }
-
-#first, #second, #third {
-    background-color: #f8f9fa;
-    padding: 1.5rem;
-    border-radius: 8px;
+.pillar-card { 
+    padding: 0;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
 }
+.pictures {
+    width: 100%;
+    height: 230px;          /* Cố định chiều cao để 3 ảnh bằng nhau tăm tắp */
+    object-fit: cover;      /* Ảnh thật lấp đầy khung, không bị méo */
+    border-radius: 16px;    /* Bo góc tròn lớn giống mẫu */
+    margin-bottom: 1.1rem;
+    transition: transform 0.3s ease;
+}
+.pictures:hover {
+    transform: translateY(-4px); 
+}
+.pillar-card h5 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+}
+.pillar-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 1rem;
+    flex-grow: 1; /* Đẩy link EXPLORE MORE xuống thẳng hàng ở đáy 3 cột */
+}
+.explore-link {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #1b6b3a; /* Màu xanh lá đậm đồng bộ chủ đề SDG-3 */
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+.explore-link:hover {
+    color: #114726;
+    transform: translateX(4px);
+}
+@media (max-width: 768px) {
+    #section4 {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
+
 #section6 {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -126,7 +171,7 @@
 .statistics {
     font-size: 3rem;
     font-weight: bold;
-    color: #198754; /* Màu xanh lá hợp chủ đề SDG-3 Sức khỏe */
+    color: #198754; 
     margin: 1rem 0;
 }
 @media (max-width: 768px) {
@@ -147,13 +192,14 @@
 	text-align: center;
 	padding: 130px 0 130px;
 }
-#section1,#section2{
-	background-color: var(--secondary-color);
-}
+
 #state{
 	margin: 20px;
 	margin-bottom: 30px;
 }
 #para{
 	padding: 0 70px 0 70px;
+}
+#image{
+	width: 100%;
 }
