@@ -1,6 +1,7 @@
 <!--mental health.html - kacper okiki-->
 <!DOCTYPE html>
 <html lang="en">
+ 
 
 	<head>
 		<title> Mental Health </title>
@@ -162,4 +163,430 @@
 	<footer> 
 	</footer>
 	</body>	
+
+	<head>
+		<meta charset="utf-8">
+		<title>Mental Health</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="author" content="Kacper Okiki">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"> <!-- BOOSTRAP ICONSSSSSS -->
+				<!-- STYLE SHEETS -->
+			<link rel="stylesheet" href="css/base.css">
+			<link rel="stylesheet" href="css/mental.css">
+			<!-- FONTS OF DOOM -->
+				<link rel="preconnect" href="https://fonts.googleapis.com">
+				<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+			<!--java script of asweomseness-->	
+	</head>
+	<body class="page-mental">
+	
+			<!-- This is navbar and it should look the same on every page -->
+			<nav class="navbar navbar-expand-lg bg-body-tertiary">
+				<div class="container-fluid">
+					<a class="navbar-brand" href="index.html"><i class="bi bi-activity"></i></a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link " href="index.html">Home Page</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="mental.html">Mental health</a>
+							</li>
+							<li class="nav-item dropdown"> <!-- This means Physical Health part is actually 2 pages: Exercise and Diet as the wireframe -->
+								<a class="nav-link dropdown-toggle" href="physical.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+									Physical health
+								</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="exercise.html">Exercise</a></li>
+									<li><a class="dropdown-item" href="diet.html">Diet</a></li>
+						
+								</ul>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link " href="lifestyle.html">Lifestyle</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link " href="about.html">About us</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link " href="help.html">Get Help</a>
+							</li>
+						</ul>
+						<form class="d-flex" role="search">
+							<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+							<button class="btn btn-outline-success" type="submit"><i class="bi bi-search-heart"></i></button>
+						</form>
+					</div>
+				</div>
+			</nav>
+			
+		
+		<section class="hero">	<!-- hero section -->
+				<header>
+				<div class="container text-center">
+				  <div class="row">
+				  
+					<div class="col">
+					<h1>Your Health Matters .</h1>
+					
+					</div>
+				  </div>
+				</div>
+				</header>
+			
+		</section>
+		
+	
+		<!--THE SEPERATOR BETWEEN LINE BETWEEN PAGES -->
+			<div class="Pop-Out">
+				<span class="line"></span>
+				<h2>THE FIRST STEP</h2>
+				<span class="line"></span>
+			</div>
+		
+		<!-- the intro after the line lil overview -->
+		<section class="mental-intro">
+					<div class="container">
+						<div class="row align-items-start">
+
+							<!-- Left column -->
+							<div class="col-lg-6">
+								<h2>TAKE BACK YOUR MIND</h2>
+							</div>
+
+							<!-- Right column -->
+							<div class="col-lg-6">
+								<p>
+									Mental health is an essential part of our
+									overall well-being. Understanding the
+									challenges we face and developing healthy
+									habits can help us build resilience,
+									strengthen relationships and improve
+									our quality of life.
+								</p>
+
+								<div class="intro-buttons">
+									<a href="#challenges">UNDERSTAND</a>
+									<a href="#habits">BUILD HEALTHY HABITS</a>
+								</div>
+							</div>
+
+						</div>
+					</div>
+		</section>
+		
+		<section class="challenges" id="challenges">
+
+			<div class="container">
+
+				<!-- Section introduction -->
+				<div class="challenges-intro">
+					<h2>THE CHALLENGES</h2>
+					<p>
+						Everyone experiences mental health challenges differently.
+						Understanding these challenges is an important first step
+						towards improving our well-being.
+					</p>
+				</div>
+
+				<!-- Challenge grid -->
+				<div class="row row-cols-1 row-cols-lg-2 g-5">
+				<!-- Challenge 1 -->
+				<div class="col">
+					<div class="challenge-item">
+						<div class="challenge-number">01</div>
+						<div class="challenge-content">
+							<h3>Anxiety</h3>
+							<p>Constant worry that can be difficult to switch off.</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Challenge 2 -->
+				<div class="col">
+					<div class="challenge-item">
+						<div class="challenge-number">02</div>
+						<div class="challenge-content">
+							<h3>Stress</h3>
+							<p>Feeling overwhelmed by pressure and everyday demands.</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Challenge 3 -->
+				<div class="col">
+					<div class="challenge-item">
+						<div class="challenge-number">03</div>
+						<div class="challenge-content">
+							<h3>Loneliness</h3>
+							<p>Feeling disconnected or isolated from others.</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Challenge 4 -->
+				<div class="col">
+					<div class="challenge-item">
+						<div class="challenge-number">04</div>
+						<div class="challenge-content">
+							<h3>Negative Thinking</h3>
+							<p>Patterns of thought that can affect how we see ourselves and the world around us.</p>
+						</div>
+					</div>
+				</div>
+
+				<!-- Challenge 5 -->
+				<div class="col">
+					<div class="challenge-item">
+						<div class="challenge-number">05</div>
+						<div class="challenge-content">
+							<h3>Media Overconsumption</h3>
+							<p>Excessive social media and internet use can drain our creativity, drive, peace of mind and sense of purpose.</p>
+						</div>
+					</div>
+				</div>
+
+			
+
+			</div>
+
+		</section>
+		
+		<div class="Pop-Out">
+				<span class="line"></span>
+				<h2>BUILD YOUR FUTURE TODAY</h2>
+				<span class="line"></span>
+			</div>
+		
+		<section class="habits" id="habits">
+
+			<div class="container">
+
+				<!-- Section heading -->
+				<div class="habits-intro">
+					<h2>6 HABITS FOR A HEALTHIER MIND</h2>
+					<p>Small, consistent habits can help support your mental well-being.</p>
+				</div>
+
+				<!-- Bootstrap grid -->
+				<div class="row row-cols-1 row-cols-lg-2 g-5">
+
+					<!-- Habit 1 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-moon"></i> <!-- bootstrap icons -->
+							</div>
+							<div class="habit-content">
+								<h3>Sleep well</h3>
+								<p>Get enough quality sleep to improve your mood, focus and energy.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- Habit 2 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-leaf"></i>
+							</div>
+							<div class="habit-content">
+								<h3>Mindfulness</h3>
+								<p>Focus on the present moment and become more aware of your thoughts and feelings.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- Habit 3 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-journal-text"></i>
+							</div>
+							<div class="habit-content">
+								<h3>Journaling</h3>
+								<p>Write down your thoughts and feelings to process emotions and reflect.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- Habit 4 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-heart"></i>
+							</div>
+							<div class="habit-content">
+								<h3>Prayer</h3>
+								<p>If we don't know the One who created us; we become limited to self-discovery.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- Habit 5 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-flower1"></i>
+							</div>
+							<div class="habit-content">
+								<h3>Gratitude Adjustment</h3>
+								<a href="https://www.youtube.com/watch?v=w1ml2c2sQbQ" ><p>There is a positive in each situation; we just have to look for it.</p> </a> <!-- if you put this video into practice (the scriptures) it will imrpove your life 100% -->
+							</div>
+						</div>
+					</div>
+
+					<!-- Habit 6 -->
+					<div class="col">
+						<div class="habit-item">
+							<div class="habit-icon">
+								<i class="bi bi-people"></i>
+							</div>
+							<div class="habit-content">
+								<h3>Healthy relationships</h3>
+								<p>You're the sum of the 5 people you spend the most time with.</p>
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</section>
+		<section class="social-issue">
+				<div class="container">
+					<div class="row g-4">
+						<div class="col-md-6">
+							<h2>DON'T FACE IT ALONE</h2>
+							<p>
+								Talking to someone you trust can be an important
+								first step when dealing with mental health challenges.
+								Sharing what you are experiencing can help you feel
+								heard, understood and supported.
+							</p>
+							<p>
+								You do not need to have all the answers before
+								opening up. Sometimes, simply having someone listen
+								makes a difference.
+							</p>
+						</div>
+						
+
+						<div class="col-md-6">
+							<div class="social-content">
+								<h3>WHO CAN YOU TALK TO?</h3>
+								<ul>
+									<li>A trusted friend</li>
+									<li>A parent or family member</li>
+									<li>A teacher or lecturer</li>
+									<li>A mentor or someone you look up to</li>
+								</ul>
+							</div>
+						</div>
+						
+						<div class="encouragement" id="encouragement">
+							<span class="encouragement-label">A REMINDER</span>
+
+								<h3>YOU CAN <span>DO THIS!</span></h3>
+
+								<p id="reminder-text">
+								One conversation can be the first step.
+								</p>
+
+							<button id="reminder-button" type="button">
+								I NEED A REMINDER
+							</button>
+						</div>
+					</div>
+		</section>
+							
+		<section class="cta">
+			<div class="container">
+
+				<h2 class="cta-title">
+					TAKE BACK CONTROL OF YOUR LIFE
+					<span class="cta-highlight">TODAY.</span>
+				</h2>
+
+				<p class="cta-text">
+					One Day or Day One. You Decide.
+				</p>
+
+					<div class="cta-buttons">
+						<a href="help.html" class="cta-primary">Get Help</a>
+
+						<a href="index.html" class="cta-secondary">Back to Home</a>
+					</div>
+
+			</div>
+		</section>
+			<!--universal footer should be-->
+		<!-- The footer for sources, copyright, disclaimer or author line -->
+		<footer class="site-footer">
+
+			<div class="container">
+
+				<div class="row footer-content">
+
+					<!-- ABOUT -->
+					<div class="col-md-4 footer-column">
+						<h3>About the Project</h3>
+						<p>
+							A student-led website promoting good health
+							and well-being through education, awareness
+							and healthier everyday choices.
+						</p>
+						<a href="index.html">Visit Home Page</a>
+					</div>
+
+					<!-- OUR TEAM -->
+					<div class="col-md-4 footer-column">
+						<h3>Created By</h3>
+						<p><strong>Kacper Okiki</strong> – Mental Health & About Us</p>
+						<p><strong>Nhung</strong> – Home Page & Get Help</p>
+						<p><strong>Ethan</strong> – Physical Health</p>
+						<p><strong>Cleophas</strong> – Lifestyle</p>
+					</div>
+
+					<!-- DISCLAIMER -->
+					<div class="col-md-4 footer-column">
+						<h3>Disclaimer & Sources</h3>
+						<p>
+							This website is created for educational purposes
+							and does not replace professional medical advice.
+						</p>
+						<a href="https://www.instagram.com/dublin.church/">Find Actual Support </a> <br>
+						<a href="help.html">Find Temporary Support </a>
+					</div>
+
+				</div>
+
+				<hr>
+
+				<!-- BOTTOM FOOTER -->
+				<div class="footer-bottom">
+
+					<p>Created by Kacper, Nhung, Ethan and Cleophas.</p>
+
+					<p class="copyright">
+						&copy; 2026 Good Health and Well-being. All rights reserved.
+					</p>
+
+				</div>
+
+			</div>
+
+		</footer>
+			
+		<script src="js/mental.js"></script>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+	
+		</body>
+
+
 </html>

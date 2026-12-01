@@ -1,0 +1,230 @@
+h1{
+	color: #1a3300;
+	font-weight: bold;
+}
+h2{
+	font-weight: bold;
+}
+h4{
+	font-weight: bold;
+}
+.headers{
+	margin-bottom: 20px;
+}
+.container{
+	max-width: 1140px;       
+    margin: 0 auto;          
+    padding: 20px 32px;
+}
+.welcoming {
+    position: relative;
+    width: 100%;
+    height: 85vh; 
+    overflow: hidden;
+    margin-bottom: 3rem;
+	display: flex;
+	align-items: flex-end;     /* Đẩy nội dung xuống phía dưới */
+    justify-content: flex-end;   /* Đẩy nội dung sang bên phải */
+    padding: 0 5% 350px 5%;
+}
+#welcome_pic{
+	position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cắt ảnh thông minh để tràn kín khung mà không bị méo */
+    filter: brightness(0.6); 
+    z-index: 1;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    max-width: 800px;
+    padding: 0 20px;
+	text-align: center;
+}
+.welcoming h2 {
+  top: 48px; /* Khoảng cách từ mép trên banner xuống tiêu đề */
+}
+
+.welcoming h5 {
+  top: 105px; /* Nằm ngay dưới h1, vẫn ở phần trống phía trên */
+  line-height: 1.5;
+}
+.awareness {
+    width: 100%;
+    background-color: #264c00; 
+    padding: 36px 0;
+    margin-bottom: 24px;
+	color: white;
+}
+#section1{
+	margin-bottom: 80px;
+}
+#section2{
+	margin-bottom: 30px;
+}
+.section-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+}
+.section-inner .text-content {
+    flex: 1;
+}
+.section-inner img {
+    width: 42%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .section-inner {
+        flex-direction: column;
+        padding: 0 16px;
+    }
+
+    #section2 .section-inner {
+        flex-direction: column-reverse; /* Giữ chữ ở trên, ảnh ở dưới trên mobile nếu muốn */
+    }
+
+    .section-inner img {
+        width: 100%;
+        height: 220px;
+    }
+}
+
+#section4 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin: 4rem 0;
+}
+#section4 h4 {
+    grid-column: 1 / -1;
+    margin-bottom: 0.5rem;
+}
+#first, #second, #third{
+	padding-left: 30px;
+}
+.pictures {
+    width: 100%;
+    height: 230px;          /* Cố định chiều cao để 3 ảnh bằng nhau tăm tắp */
+    object-fit: cover;      /* Ảnh thật lấp đầy khung, không bị méo */
+    border-radius: 16px;    /* Bo góc tròn lớn giống mẫu */
+    margin-bottom: 1.1rem;
+    transition: transform 0.3s ease;
+}
+.pictures:hover {
+    transform: translateY(-4px); 
+}
+.pillar-card h5 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+}
+.pillar-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 1rem;
+    flex-grow: 1; /* Đẩy link EXPLORE MORE xuống thẳng hàng ở đáy 3 cột */
+}
+.explore-link {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #1b6b3a; /* Màu xanh lá đậm đồng bộ chủ đề SDG-3 */
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+.explore-link:hover {
+    color: #114726;
+    transform: translateX(4px);
+}
+@media (max-width: 768px) {
+    #section4 {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
+
+#section5{
+	padding-top: 20px;
+}
+#fact{
+	padding-top: 40px;
+}
+#section6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin: 3rem 0;
+}
+
+#ireland, #global {
+    border: 1px solid #dee2e6;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.statistics {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #198754; 
+    margin: 1rem 0;
+}
+@media (max-width: 768px) {
+    #section4, #section6 {
+        grid-template-columns: 1fr; /* one column on mobile phone */
+    }
+}
+.pictures{
+	width: 80%;
+    height: 80%;
+}
+#intro{
+	text-align: center;
+	padding: 0 0 100px;
+	margin: 30px 100px 20px 100px;
+}
+.heading{
+	text-align: center;
+	padding: 130px 0 130px;
+}
+
+#state{
+	margin: 20px;
+	margin-bottom: 30px;
+}
+.para{
+	padding: 0 70px 0 70px;
+}
+#image{
+	width: 100%;
+}
+.smallcap{
+	margin: 20px 0 0 70px;
+	font-size: 14px;
+	text-align: center;
+}
+a{
+	text-decoration: none;
+	color: #1b6b3a;
+}
+a:hover {
+    color: #114726;
+}
