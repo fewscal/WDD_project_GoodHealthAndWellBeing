@@ -8,6 +8,7 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 		<link rel="stylesheet" href="css/base.css">
 		<link rel="stylesheet" href="css/help.css">
 		<script src="js/script.js"></script>
@@ -23,10 +24,10 @@
 				<div class="collapse navbar-collapse" id="navbarSupportedContent">
 					<ul class="navbar-nav me-auto mb-2 mb-lg-0">
 						<li class="nav-item">
-							<a class="nav-link active" aria-current="page" href="index.html">Home Page</a>
+							<a class="nav-link" aria-current="page" href="index.html">Home Page</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link active" href="mental.html">Mental health</a>
+							<a class="nav-link" href="mental.html">Mental health</a>
 						</li>
 						<li class="nav-item dropdown"> <!-- This means Physical Health part is actually 2 pages: Exercise and Diet as the wireframe -->
 							<a class="nav-link dropdown-toggle" href="physical.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -40,10 +41,10 @@
 							</ul>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link active" href="lifestyle.html">Lifestyle</a>
+							<a class="nav-link" href="lifestyle.html">Lifestyle</a>
 						</li>
 						<li class="nav-item">
-							<a class="nav-link active" href="about.html">About us</a>
+							<a class="nav-link" href="about.html">About us</a>
 						</li>
 						<li class="nav-item">
 							<a class="nav-link active" href="help.html">Get Help</a>
@@ -62,7 +63,7 @@
 				<div class="heading">
 				<!--Introduction to this page -->
 					<h1> YOUR HEALTH MATTERS. WE'RE HERE TO HELP. </h1>
-					<p id="introduction"> Taking care of your health starts with understanding your needs. Whether you want to check your health indicators, seek professional guidance or find reliable support, we're here to help you take the next step towards better well-being. </p>
+					<p id="introduction"> Taking care of your health starts with understanding your needs. Whether you want to check your health indicators, seek for guidance or find reliable support, we're here to help you take the next step towards better well-being. </p>
 				</div>
 				<!-- Form serves as a calculator -->
 				<div id="section1">
@@ -129,11 +130,14 @@
 				</div>
 				
 				<div id="section2">
-					<h2> YOUR BMI IS JUST THE BEGINNING </h2>
-					<p> BMI can provide a useful starting point for understanding weight-related health risks. However, it does not measure body fat directly or account for factors such as muscle mass, body composition and individual health conditions.
-						
-					Your overall health depends on many factors, including nutrition, physical activity, sleep and mental well-being. </p>
-					<img src="#" alt="explain">
+					<h2 id="h2">YOUR BMI IS JUST THE BEGINNING</h2>
+					<div id="inner">
+						<div id="explain">
+							<p>BMI can provide a useful starting point for understanding weight-related health risks. However, it does not measure body fat directly or account for factors such as muscle mass, body composition and individual health conditions.</p>
+							<p>Your overall health depends on many factors, including nutrition, physical activity, sleep and mental well-being.</p>
+						</div>
+						<img id="help" src="images/help.jpg" alt="explain">
+					</div>
 				</div>
 				<!-- Health service application -->
 				<div id="section3">
@@ -178,7 +182,25 @@
 								<div class="phone-container">
 								<select name="country_code">
 									<option value="+353">(+353)</option>
-									<option value="+84">(+44)</option>
+									<option value="+43">(+43)</option>
+									<option value="+48">(+48)</option>
+									<option value="+32">(+32)</option>
+									<option value="+351">(+351)</option>
+									<option value="+39">(+39)</option>
+									<option value="+420">(+420)</option>
+									<option value="+7">(+7)</option>
+									<option value="+358">(+358)</option>
+									<option value="+45">(+45)</option>
+									<option value="+49">(+49)</option>
+									<option value="+44">(+44)</option>
+									<option value="+31">(+31)</option>
+									<option value="+36">(+36)</option>
+									<option value="+30">(+30)</option>
+									<option value="+41">(+41)</option>
+									<option value="+34">(+34)</option>
+									<option value="+46">(+46)</option>
+									<option value="+39">(+39)</option>
+									<option value="+47">(+47)</option>
 								</select>
 								<input type="tel" id="phone" name="phone_number">
 								</div>
@@ -207,37 +229,126 @@
 				</div>
 				<!-- Hotlines and websites if needed -->
 				<div id="section4">
-					<h2> FIND THE SUPPORT YOU NEED </h2>
-					<div id="general">
-						<h5> General Health Information </h5>
+					<div class="support-header">
+						<h2>FIND THE SUPPORT YOU NEED</h2>
+						<p class="support-subtitle">Explore trusted organisations, health information and support services.</p>
+						<div class="support-quick-nav">
+							<a href="#general" class="quick-link">General Health Information</a>
+							<a href="#mentalSupport" class="quick-link">Mental Health &amp; Emotional Support</a>
+							<a href="#emergency" class="quick-link">Medical &amp; Emergency Support</a>
+						</div>
 					</div>
-					<div id="mentalSupport">
-						<h5> Mental Health & Emotional Support </h5>
-					</div>
-					<div id="emergency">
-						<h5> Medical & Emergency Support </h5>
+
+					<div class="support-list">
+						<!-- Card 1: General Health Information -->
+						<div id="general" class="support-item is-general">
+							<div class="support-icon-box">
+								<i class="bi bi-heart-pulse"></i>
+							</div>
+							<div class="support-content">
+								<h5>General Health Information</h5>
+								<p class="support-desc">Information and advice to help you maintain a healthy lifestyle.</p>
+								<ul>
+									<li>NHS / HSE health information</li>
+									<li>Healthy eating and nutrition</li>
+									<li>Exercise and physical activity</li>
+									<li>Sleep and preventive healthcare</li>
+								</ul>
+							</div>
+						</div>
+
+						<!-- Card 2: Mental Health & Emotional Support -->
+						<div id="mentalSupport" class="support-item is-mental">
+							<div class="support-icon-box">
+								<i class="bi bi-chat-heart"></i>
+							</div>
+							<div class="support-content">
+								<h5>Mental Health &amp; Emotional Support</h5>
+								<p class="support-desc">Find guidance and support when dealing with emotional or psychological challenges.</p>
+								<ul>
+									<li>Stress and anxiety support</li>
+									<li>Depression and emotional well-being</li>
+									<li>Counselling and therapy services</li>
+									<li>Crisis helplines</li>
+								</ul>
+							</div>
+						</div>
+
+						<!-- Card 3: Medical & Emergency Support -->
+						<div id="emergency" class="support-item is-emergency">
+							<div class="support-icon-box">
+								<i class="bi bi-hospital"></i>
+							</div>
+							<div class="support-content">
+								<h5>Medical &amp; Emergency Support</h5>
+								<p class="support-desc">Know where to seek medical assistance and what to do in an emergency.</p>
+								<ul>
+									<li>GP and healthcare services</li>
+									<li>Hospitals and medical centres</li>
+									<li>Emergency contacts</li>
+									<li>First aid information</li>
+								</ul>
+							</div>
+						</div>
 					</div>
 				</div>
 			</div>
 		</main>
 		<!-- The footer for sources, copyright, disclaimer or author line -->
-		<footer>
-			<div class ="footer site">
-				<div class="row1-footer">
-					<div class="col-md-6">
-						<p>Page by: [Thi Trang Nhung La]</p>
+		<footer class="site-footer">
+
+			<div class="container">
+
+				<div class="row footer-content">
+
+					<!-- ABOUT -->
+					<div class="col-md-4 footer-column">
+						<h3>About the Project</h3>
+						<p>
+							A student-led website promoting good health
+							and well-being through education, awareness
+							and healthier everyday choices.
+						</p>
+						<a href="index.html">Visit Home Page</a>
 					</div>
-					<div class="col-md-6">
-						<p>The site is educational and not medical advice.</p>
+
+					<!-- OUR TEAM -->
+					<div class="col-md-4 footer-column">
+						<h3>Created By</h3>
+						<p><strong>Kacper Okiki</strong> – Mental Health & About Us</p>
+						<p><strong>Nhung</strong> – Home Page & Get Help</p>
+						<p><strong>Ethan</strong> – Physical Health</p>
+						<p><strong>Cleophas</strong> – Lifestyle</p>
 					</div>
+
+					<!-- DISCLAIMER -->
+					<div class="col-md-4 footer-column">
+						<h3>Disclaimer & Sources</h3>
+						<p>
+							This website is created for educational purposes
+							and does not replace professional medical advice.
+						</p>
+						<a href="https://www.instagram.com/dublin.church/">Find Actual Support </a> <br>
+						<a href="help.html">Find Temporary Support </a>
+					</div>
+
 				</div>
-				<div class="row2-footer">
-					<div class="col-md-6">
-						<p>Sources</p>
-					</div>
-				<p class="text-center mb-0">Copyright</p>
-			
+
+				<hr>
+
+				<!-- BOTTOM FOOTER -->
+				<div class="footer-bottom">
+
+					<p>Created by Kacper, Nhung, Ethan and Cleophas.</p>
+
+					<p class="copyright">
+						&copy; 2026 Good Health and Well-being. All rights reserved.
+					</p>
+
+				</div>
+
 			</div>
+
 		</footer>
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 	</body>
