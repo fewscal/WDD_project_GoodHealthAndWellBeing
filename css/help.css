@@ -463,3 +463,14 @@ h2 {
 	margin-left: 80px;
 	max-width: 580px;
 }
+.info{
+	text-decoration: none;
+	color: color: var(--text-color);
+}
+.info:hover{
+	color: var(--secondary-color);
+}
+.number{
+	color: red;
+	font-size: 20px;
+}
