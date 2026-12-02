@@ -102,6 +102,7 @@
 											<option value="white">White</option>
 											<option value="black">Black</option>
 											<option value="mixed">Mixed / Other</option>
+											<option value="no">Prefer not to say</option>
 										</select>
 									</div>
 								</div>
@@ -109,7 +110,7 @@
 								<div class="bmi-col">
 									<div class="bmi-field">
 										<label for="bmi-age" class="bmi-label">Age</label>
-										<input type="number" id="bmi-age" name="bmi_age" min="2" max="120" placeholder="e.g. 18" required>
+										<input type="number" id="bmi-age" name="bmi_age" max="120" placeholder="e.g. 18" required>
 									</div>
 
 									<div class="bmi-field">
@@ -142,18 +143,19 @@
 				<div id="section3">
 					<div class="intro">
 						<h2> YOU DON'T HAVE TO FIGURE IT OUT ALONE </h2>
-						<p> Everyone's health journey is different. If you have questions or concerns about your physical or mental well-being, you can use the form below to request further guidance. Tell us what you need help with and how we can contact you. </p>
+						<p> Everyone's health journey is different. If you have questions or concerns about your physical or mental well-being, you can use the form below to request further guidance.</p>
+						<p id="classify"> (This is a student project demo. Your information is not sent or stored.) </p>
 					</div>
 					<div class="form2">
-						<form id="getHelp">
-							<h4> Consultation Request </h4>
+						<form id="getHelp" novalidate>
+							<h4> Request guidance (demo) </h4>
 							<div class="form-row">
 								<div class="form-group">
 									<label for="first-name">Name</label>
-									<input type="text" id="first-name" name="last_name" placeholder="First" />
+									<input type="text" id="first-name" name="first_name" placeholder="First" />
 								</div>
 								<div class="form-group">
-									<label for="last-name" style="visibility: hidden;">Last Name</label>
+									<label for="last-name" class="hidden">Last Name</label>
 									<input type="text" id="last-name" name="last_name" placeholder="Last" />
 								</div>
 							</div>
@@ -167,7 +169,7 @@
 									<input type="number" id="age" name="age">
 								</div>
 								<div class="form-group">
-									<label for "sex">Sex</label>
+									<label for="sex">Sex</label>
 									<select id="sex" name="sex">
 										<option value="">--Select--</option>
 										<option value="male">Male</option>
@@ -208,13 +210,24 @@
 								<label for="address">Address</label>
 								<input type="text" id="address" name="address" />
 							</div>
+							<div class="form-group full-width">
+								<label for="problem">What would you like help with?</label>
+								<textarea id="problem" name="problem" rows="4" placeholder="Briefly describe what you need guidance on..."></textarea>
+							</div>
 							<div class="submit-container">
 								<button type="submit">SUBMIT</button>
 							</div>
 							
 							
-							<h6 id="notice"> Important information </h6>
-							<p> This form is intended for general enquiries and consultation requests. It does not provide medical diagnosis or guarantee an appointment with a healthcare professional. For medical concerns, contact your GP or an appropriate healthcare service. </p>
+							<div class="important-notice">
+								<h6 id="notice">
+									<i class="bi bi-info-circle" aria-hidden="true"></i>
+									<span>Important information</span>
+								</h6>
+								<p>
+									This form is intended for general enquiries and consultation requests. It does not provide medical diagnosis or guarantee an appointment with a healthcare professional. For medical concerns, contact your GP or an appropriate healthcare service.
+								</p>
+							</div>
 						</form>
 						
 					</div>

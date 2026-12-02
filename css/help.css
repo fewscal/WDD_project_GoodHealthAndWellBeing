@@ -255,7 +255,10 @@ h2 {
   margin-right: auto;
   color: #D9D9D9;
 }
-
+#section3 .intro #classify {
+	font-size: 15px;
+	color: #ffffff;
+}
 .form2 {
   background-color: #ffffff;
   padding: 40px;
@@ -313,16 +316,31 @@ h2 {
   margin-right: auto;
 }
 
-#notice {
-  margin-top: 28px;
-  font-size: 0.9rem;
-  color: #2d2d2d;
+.important-notice {
+  margin-top: 24px;
 }
 
-#notice + p {
-  font-size: 0.85rem;
-  color: #6e6e6e;
-  margin-top: 4px;
+#notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #222222;
+}
+
+#notice i {
+  color: #0d6efd; 
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.important-notice p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #2d2d2d;
 }
 #section4 {
   max-width: 1100px;
@@ -473,4 +491,12 @@ h2 {
 .number{
 	color: red;
 	font-size: 20px;
+}
+#bmi-result {
+    margin-top: 20px;
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    background-color: #f4f7f2;
+    border-left: 4px solid #7fa043; /* Tone xanh khớp với nút bấm của bạn */
+    border-radius: 6px;
 }
