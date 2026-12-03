@@ -1,3 +1,9 @@
+.jost-<uniquifier> {
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
 h1{
 	color: #1a3300;
 	font-weight: bold;
@@ -14,7 +20,13 @@ h4{
 .container{
 	max-width: 1140px;       
     margin: 0 auto;          
+    padding: 28px 0;
+}
+.ending{       
+    margin: 0 auto;          
     padding: 20px 32px;
+	background-color: white;
+	width: 100%
 }
 .welcoming {
     position: relative;
@@ -101,12 +113,17 @@ h4{
         height: 220px;
     }
 }
+#section3 {
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+}
 
 #section4 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-    margin: 4rem 0;
+    gap: 1.75rem;
+    margin: 2.5rem 0 4rem;
+    align-items: stretch;
 }
 #section4 h4 {
     grid-column: 1 / -1;
@@ -115,39 +132,61 @@ h4{
 #first, #second, #third{
 	padding-left: 30px;
 }
+.pillar-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 14px;
+    padding: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 .pictures {
     width: 100%;
-    height: 230px;          /* Cố định chiều cao để 3 ảnh bằng nhau tăm tắp */
-    object-fit: cover;      /* Ảnh thật lấp đầy khung, không bị méo */
-    border-radius: 16px;    /* Bo góc tròn lớn giống mẫu */
-    margin-bottom: 1.1rem;
-    transition: transform 0.3s ease;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+    display: block;
 }
 .pictures:hover {
     transform: translateY(-4px); 
 }
-.pillar-card h5 {
-    font-size: 1.15rem;
+.pillar-img-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: #f8f9f7;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headers {
+    font-size: 1.1rem;
     font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 0.5rem;
-    color: #1a1a1a;
+    margin-bottom: 0.45rem;
 }
 .pillar-card p {
-    font-size: 0.95rem;
+    font-size: 0.94rem;
     line-height: 1.6;
-    color: #333333;
-    margin-bottom: 1rem;
-    flex-grow: 1; /* Đẩy link EXPLORE MORE xuống thẳng hàng ở đáy 3 cột */
+    margin-bottom: 1.1rem;
+}
+.explore-group {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
 }
 .explore-link {
     display: inline-block;
     text-decoration: none;
     font-size: 0.85rem;
     font-weight: 700;
-    letter-spacing: 0.5px;
-    color: #1b6b3a; /* Màu xanh lá đậm đồng bộ chủ đề SDG-3 */
+    letter-spacing: 0.4px;
+    color: #1b6b3a;
     transition: transform 0.2s ease, color 0.2s ease;
 }
 .explore-link:hover {
@@ -157,7 +196,7 @@ h4{
 @media (max-width: 768px) {
     #section4 {
         grid-template-columns: 1fr;
-        gap: 2.5rem;
+        gap: 1.5rem;
     }
 }
 
@@ -179,6 +218,7 @@ h4{
     padding: 2rem;
     border-radius: 8px;
     text-align: center;
+	background-color: #eff5ef;
 }
 
 .statistics {
@@ -207,11 +247,13 @@ h4{
 }
 
 #state{
-	margin: 20px;
-	margin-bottom: 30px;
+	font-weight: 800;
+    letter-spacing: 0.4px;
+    margin-bottom: 0.75rem;
 }
 .para{
-	padding: 0 70px 0 70px;
+	line-height: 1.65;
+    margin-bottom: 0;
 }
 #image{
 	width: 100%;
@@ -227,4 +269,11 @@ a{
 }
 a:hover {
     color: #114726;
+}
+#section7{
+	max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px;
+	font-family: "Jost", sans-serif;
+	text-align: center;
 }
