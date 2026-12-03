@@ -5,10 +5,14 @@
 		<title>Home Page</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="author" content="Nhung La">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 		<link rel="stylesheet" href="css/base.css">
 		<link rel="stylesheet" href="css/home.css">
-		<script src="js/script.js"></script>
 	</head>
 	<body>
 		<!-- This is navbar and it should look the same on every page -->
@@ -27,7 +31,7 @@
 							<a class="nav-link" href="mental.html">Mental health</a>
 						</li>
 						<li class="nav-item dropdown"> <!-- This means Physical Health part is actually 2 pages: Exercise and Diet as the wireframe -->
-							<a class="nav-link dropdown-toggle active" href="physical.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+							<a class="nav-link dropdown-toggle" href="physical.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
 								Physical health
 							</a>
 							<ul class="dropdown-menu">
@@ -57,80 +61,104 @@
 		<!-- This part is the main content on each page -->
 		<main>
 			<div class="heading">
+				<h1> Your Health, Your Well-being, Your Future. </h1>
+			</div>
+			<div class="welcoming">
 				<img src="images/pic1.jpg" alt="welcome pic" id="welcome_pic">
 				<div class="hero-content">
-					<h1>Welcome to SDG-3</h1>
+					<h2>Welcome to SDG-3</h2>
 					<h5>This is a student project aiming to support UN Sustainable Development Goal 3: Good Health and Well-being. Discover practical ways to build healthier habits and create a better balance in everyday life.</h5>
 				</div>
 			</div>
 			<div class="container">
-				
-				
 			
 				<!-- Introduction to health and well-being -->
 				<div id="intro">
 					<h3> The definition of good health and well-being </h3>
+					<br>
 					<p> Health is the foundation for everything else we do. So what does Good Health actually mean?</p>
 					
 					<p>"Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity."</p> 
-					<a href="https://www.who.int/about/governance/constitution">(Source: WHO – Constitution)</a>
-					
+					<a target="_blank" rel="noopener noreferrer" href="https://www.who.int/about/governance/constitution">(Source: WHO – Constitution)</a>
+
 					<p>Having a good health is about more than avoiding illness. It means looking after your body, your mind and your relationships. When we sleep well, eat well, stay active and have people to lean on, we have more energy to study, work and enjoy life. Small habits built early can protect our health for years to come. </p>
 					
 					
 				</div>
+			</div>
 				<!-- The importance of good health and raise awareness -->
-				<div id="section1">
-					<div class="text-content">
-						<h3> YOUR HEALTH MATTERS </h3>
-						<p> Many health problems can be solved through awareness, prevention and access to appropriate healthcare. Building healthy habits today can help improve quality of life in the future. Therefore, it is important to take action and take good care of both your mental and physical health right now!</p>
+				<div class="awareness">
+					<div id="section1">
+						<div class="section-inner">
+							<div class="text-content">
+								<h3 class="headers">YOUR HEALTH MATTERS</h3>
+								<p>Many health problems can be solved through awareness, prevention and access to appropriate healthcare. Building healthy habits today can help improve quality of life in the future. Therefore, it is important to take action and take good care of both your mental and physical health right now!</p>
+							</div>
+							<img src="images/pic2.jpg" alt="importance">
+						</div>
 					</div>
-					<img src="images/pic2.jpg" alt="importance">
-				</div>
-				
-				<div id="section2">
-					<div class="text-content">
-						<h3> SMALL HABITS, BIG DIFFERENCES </h3>
-						<p> A healthier lifestyle does not require dramatic changes. Regular physical activity, balanced nutrition, sufficient sleep and time to relax can all contribute to better well-being.<br>
-					
-						Start with small changes step-by-step and build routines that work for your everyday life. </p>
+
+					<!-- Section 2: Nền tràn toàn màn hình, đảo chiều trái/phải -->
+					<div id="section2">
+						<div class="section-inner">
+							<img src="images/pic3.jpg" alt="motivate">
+							<div class="text-content">
+								<h3 class="headers">SMALL HABITS, BIG DIFFERENCES</h3>
+								<p>A healthier lifestyle does not require dramatic changes. Regular physical activity, balanced nutrition, sufficient sleep and time to relax can all contribute to better well-being.<br>Start with small changes step-by-step and build routines that work for your everyday life.</p>
+							</div>
+						</div>
 					</div>
-					<img src="images/pic3.jpg" alt="motivate">
 				</div>
 				<!-- The current state of the community's health -->
+			<div class="container">
 				<div id="section3">
-					<h3> THE STATE OF OUR HEALTH </h3>
-					<p> How healthy are we really? Behind our daily routines are patterns that reveal serious challenges facing communities around the world.<br>
-					
-					From mental health concerns and physical inactivity to lifestyle-related health risks, understanding these trends can help us recognise where change is needed.<br>
-					
-					Let's take a closer look at what the latest health research tells us. </p>
+					<h3 id="state">THE STATE OF OUR HEALTH</h3>
+						<p class="para">How healthy are we really? Behind our daily routines are patterns that reveal serious challenges facing communities around the world. From mental health concerns and physical inactivity to lifestyle-related health risks, understanding these trends can help us recognise where change is needed.<br>
+						Let's take a closer look at what the latest health research tells us.</p>
 				</div>
-				
+
 				<div id="section4">
-					<h4> Three pillars of well-being </h4>
-						<div id="first">
-							<h5> Mental Health </h5>
-							<p>Understand your emotions, manage stress and build healthy relationships. Your mental well-being matters just as much as your physical health.</p>
+					<h4>Three pillars of well-being</h4>
+
+					<div id="first" class="pillar-card">
+						<div class="pillar-img-wrap">
 							<img class="pictures" src="images/pic4.jpg" alt="mental">
 						</div>
-						
-						<div id="second">
-							<h5> Physical Health </h5>
-							<p>Keep your body healthy through regular movement, balanced nutrition, preventive healthcare and sufficient rest.</p>
+						<h5 class="headers">Mental Health</h5>
+						<p>Understand your emotions, manage stress and build healthy relationships. Your mental well-being matters just as much as your physical health.</p>
+						<div class="explore-group">
+							<a href="mental.html" class="explore-link">EXPLORE MORE &rarr;</a>
+						</div>
+					</div>
+
+					<div id="second" class="pillar-card">
+						<div class="pillar-img-wrap">
 							<img class="pictures" src="images/pic5.jpg" alt="physical">
 						</div>
-						
-						<div id="third">
-							<h5> Healthy Lifestyle </h5>
-							<p>Create sustainable routines around sleep, social connections, recreation and everyday choices.</p>
+						<h5 class="headers">Physical Health</h5>
+						<p>Keep your body healthy through regular movement, balanced nutrition, preventive healthcare and sufficient rest.</p>
+						<div class="explore-group">
+							<a href="exercise.html" class="explore-link">EXPLORE MORE (EXERCISE) &rarr;</a>
+							<a href="diet.html" class="explore-link">EXPLORE MORE (DIET) &rarr;</a>
+						</div>
+					</div>
+
+					<div id="third" class="pillar-card">
+						<div class="pillar-img-wrap">
 							<img class="pictures" src="images/pic6.jpg" alt="lifestyle">
 						</div>
+						<h5 class="headers">Healthy Lifestyle</h5>
+						<p>Create sustainable routines around sleep, social connections, recreation and everyday choices.</p>
+						<div class="explore-group">
+							<a href="lifestyle.html" class="explore-link">EXPLORE MORE &rarr;</a>
+						</div>
+					</div>
 				</div>
-				
+
 				<div id="section5">
-					<h4> Health Facts & Figures </h4>
-					<p>Health statistics help us understand the challenges people face and the habits that influence their well-being. From national surveys to global research, these findings highlight why awareness, prevention and healthy choices matter.</p>
+					<h4 id="fact"> Health Facts & Figures </h4>
+					<br>
+					<p class="para">Health statistics help us understand the challenges people face and the habits that influence their well-being. From national surveys to global research, these findings highlight why awareness, prevention and healthy choices matter.</p>
 					<p class="smallcap">Latest findings from Ireland and around the world.</p>
 				</div>
 				
@@ -140,46 +168,88 @@
 						<h4 class="statistics"> 12,8% </h4>
 						<h6> Young women's mental health </h6>
 						<p> "Younger respondents reported higher rates of poor general mental health. Females aged 15 to 24 years had the highest prevalence, with one in eight (12.8%) rating their mental health as bad or very bad." </p>
-						<a href="#"> Read the full report </a>
+						<a target="_blank" rel="noopener noreferrer" href="https://www.cso.ie/en/releasesandpublications/ep/p-ihsmr/irishhealthsurvey-mainresults2025/keyfindings/"> Read the full report </a>
 					</div>
 					<div id="global">
 						<h5> 02/GLOBAL </H5>
 						<h4 class="statistics"> 31% </h4>
 						<h6> Physical inactivity worldwide </h6>
 						<p> "New data show that nearly one third (31%) of adults worldwide, approximately 1.8 billion people, did not meet the recommended levels of physical activity in 2022. The findings point to a worrying trend of physical inactivity among adults, which has increased by about 5 percentage points between 2010 and 2022." </p>
-						<a href="#"> Read the full report </a>
+						<a target="_blank" rel="noopener noreferrer" href="https://www.who.int/news/item/26-06-2024-nearly-1.8-billion-adults-at-risk-of-disease-from-not-doing-enough-physical-activity/"> Read the full report </a>
 					</div>
 				</div>
 				
+			</div>
+			<img src="images/images.png" alt="health&wellbeing" id="image">
+			<div class="ending">	
 				<div id="section7">
 					<p> Good health and well-being are essential for individuals and communities. However, access to healthcare, disease prevention and mental health support remains a challenge in many parts of the world.<br>
 					
 					The United Nations recognises this through Sustainable Development Goal 3 (SDG 3), which aims to ensure healthy lives and promote well-being for everyone at every age by 2030.<br>
 					
-					Achieving this goal requires awareness, prevention, accessible healthcare and collective action.</p>
-					<a href="#"> Source: United Nations – SDG 3 </a>
+					Achieving this goal requires awareness, prevention, accessible healthcare and collective action.
+					<a target="_blank" rel="noopener noreferrer" href="https://globalgoals.org/goals/3-good-health-and-well-being/"> Source: United Nations – SDG 3 </a></p>
+				</div>
+			</div>
+
+		</main>
+		<!-- The footer for sources, copyright, disclaimer or author line -->
+		<footer class="site-footer">
+
+			<div class="container">
+
+				<div class="row footer-content">
+
+					<!-- ABOUT -->
+					<div class="col-md-4 footer-column">
+						<h3>About the Project</h3>
+						<p>
+							A student-led website promoting good health
+							and well-being through education, awareness
+							and healthier everyday choices.
+						</p>
+						<a href="index.html">Visit Home Page</a>
+					</div>
+
+					<!-- OUR TEAM -->
+					<div class="col-md-4 footer-column">
+						<h3>Created By</h3>
+						<p><strong>Kacper Okiki</strong> – Mental Health & About Us</p>
+						<p><strong>Nhung</strong> – Home Page & Get Help</p>
+						<p><strong>Ethan</strong> – Physical Health</p>
+						<p><strong>Cleophas</strong> – Lifestyle</p>
+					</div>
+
+					<!-- DISCLAIMER -->
+					<div class="col-md-4 footer-column">
+						<h3>Disclaimer & Sources</h3>
+						<p>
+							This website is created for educational purposes
+							and does not replace professional medical advice.
+						</p>
+						<a href="https://www.instagram.com/dublin.church/">Find Actual Support </a> <br>
+						<a href="help.html">Find Temporary Support </a>
+					</div>
+
+				</div>
+
+				<hr>
+
+				<!-- BOTTOM FOOTER -->
+				<div class="footer-bottom">
+
+					<p>Created by Kacper, Nhung, Ethan and Cleophas.</p>
+
+					<p class="copyright">
+						&copy; 2026 Good Health and Well-being. All rights reserved.
+					</p>
+
 				</div>
 
 			</div>
-		</main>
-		<!-- The footer for sources, copyright, disclaimer or author line -->
-		<footer>
-			<div class ="footer site">
-				<div class="row row1-footer">
-					<div class="col-md-6">
-						<p>Page by: [Thi Trang Nhung La]</p>
-					</div>
-					<div class="col-md-6">
-						<p>The site is educational and not medical advice.</p>
-					</div>
-				</div>
-				<div class="row row2-footer">
-					<div class="col-md-6">
-						<p>Sources</p>
-					</div>
-				<p class="text-center mb-0">Copyright</p>
-			
+
 		</footer>
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+	<script src="js/home.js"></script>
 	</body>
 </html>
