@@ -64,6 +64,7 @@
 					<h1> YOUR HEALTH MATTERS. WE'RE HERE TO HELP. </h1>
 					<p id="introduction"> Taking care of your health starts with understanding your needs. Whether you want to check your health indicators, seek for guidance or find reliable support, we're here to help you take the next step towards better well-being. </p>
 				</div>
+				
 				<!-- Form serves as a calculator -->
 				<div id="section1">
 					<div class="intro">
@@ -94,6 +95,7 @@
 										<label for="height" class="bmi-label">Height (cm)</label>
 										<input type="number" id="height" name="height" min="50" max="250" step="0.1" placeholder="e.g. 160" required>
 									</div>
+									
 									<div class="bmi-field">
 										<label for="ethnicity" class="bmi-label">Ethnic background</label>
 										<select id="ethnicity" name="ethnicity">
@@ -120,7 +122,7 @@
 								</div>
 							</div>
 
-							<!-- Khu vực hiển thị kết quả sau khi bấm tính -->
+							<!-- Result after the calculation -->
 							<div id="bmi-result" aria-live="polite"></div>
 							<div class="bmi-actions">
 								<button type="submit" id="subButton">Calculate BMI</button>
@@ -129,6 +131,7 @@
 					</div>
 				</div>
 				
+				<!-- Advice -->
 				<div id="section2">
 					<h2 id="h2">YOUR BMI IS JUST THE BEGINNING</h2>
 					<div id="inner">
@@ -139,6 +142,7 @@
 						<img id="help" src="images/help.jpg" alt="explain">
 					</div>
 				</div>
+				
 				<!-- Health service application -->
 				<div id="section3">
 					<div class="intro">
@@ -154,20 +158,24 @@
 									<label for="first-name">Name</label>
 									<input type="text" id="first-name" name="first_name" placeholder="First" />
 								</div>
+								
 								<div class="form-group">
 									<label for="last-name" class="hidden">Last Name</label>
 									<input type="text" id="last-name" name="last_name" placeholder="Last" />
 								</div>
 							</div>
+							
 							<div class="form-group full-width">
 								<label for="email">Email</label>
 								<input type="email" id="email" name="email">
 							</div>
+							
 							<div class="form-row">
 								<div class="form-group">
 									<label for="age">Age</label>
 									<input type="number" id="age" name="age">
 								</div>
+								
 								<div class="form-group">
 									<label for="sex">Sex</label>
 									<select id="sex" name="sex">
@@ -178,6 +186,7 @@
 									</select>
 								</div>
 							</div>
+							
 							<div class="form-group full-width">
 								<label for="phone">Phone number</label>
 								<div class="phone-container">
@@ -206,19 +215,21 @@
 								<input type="tel" id="phone" name="phone_number">
 								</div>
 							</div>
+							
 							<div class="form-group full-width">
 								<label for="address">Address</label>
 								<input type="text" id="address" name="address" />
 							</div>
+							
 							<div class="form-group full-width">
 								<label for="problem">What would you like help with?</label>
 								<textarea id="problem" name="problem" rows="4" placeholder="Briefly describe what you need guidance on..."></textarea>
 							</div>
+							<!-- Submit -->
 							<div class="submit-container">
 								<button type="submit">SUBMIT</button>
 							</div>
-							
-							
+							<!-- Notice -->
 							<div class="important-notice">
 								<h6 id="notice">
 									<i class="bi bi-info-circle" aria-hidden="true"></i>
@@ -366,6 +377,9 @@
 					<p class="copyright">
 						&copy; 2026 Good Health and Well-being. All rights reserved.
 					</p>
+					
+					<!-- Scroll up button added by Nhung -->
+					<button type="button" id="scrollUp" onclick="scrollToTop()">Back to Top ↑</button>
 
 				</div>
 

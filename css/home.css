@@ -1,71 +1,71 @@
-.jost-<uniquifier> {
+/* GG font */
+.jost-<uniquifier {
   font-family: "Jost", sans-serif;
   font-optical-sizing: auto;
   font-weight: <weight>;
   font-style: normal;
 }
+
 h1{
 	color: #1a3300;
 	font-weight: bold;
 }
+.heading{
+	text-align: center;
+	padding: 130px 0 130px;
+}
+
 h2{
 	font-weight: bold;
+	top: 48px; /* Distance from the top edge of the banner to the heading */
 }
-h4{
-	font-weight: bold;
+.welcoming h5{
+  top: 105px; /* Located right below the h1, still within the empty space above */
+  line-height: 1.5; /* Sets the vertical spacing between lines of text for readability */
 }
-.headers{
-	margin-bottom: 20px;
-}
-.container{
-	max-width: 1140px;       
-    margin: 0 auto;          
-    padding: 28px 0;
-}
-.ending{       
-    margin: 0 auto;          
-    padding: 20px 32px;
-	background-color: white;
-	width: 100%
-}
-.welcoming {
-    position: relative;
-    width: 100%;
-    height: 85vh; 
-    overflow: hidden;
-    margin-bottom: 3rem;
-	display: flex;
-	align-items: flex-end;     /* Đẩy nội dung xuống phía dưới */
-    justify-content: flex-end;   /* Đẩy nội dung sang bên phải */
-    padding: 0 5% 350px 5%;
-}
-#welcome_pic{
-	position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /* Cắt ảnh thông minh để tràn kín khung mà không bị méo */
-    filter: brightness(0.6); 
-    z-index: 1;
-}
-.hero-content {
-    position: relative;
-    z-index: 2;
+.hero-content{
+    position: relative; /* Positions the element relative to its normal flow and allows the positioning properties 'top' and 'z-index' to take effect */
+    z-index: 2; /* Stacks it above elements with a lower z-index (like layers) */
     color: #ffffff;
     max-width: 800px;
     padding: 0 20px;
 	text-align: center;
 }
-.welcoming h2 {
-  top: 48px; /* Khoảng cách từ mép trên banner xuống tiêu đề */
+.welcoming{
+    position: relative;
+    width: 100%;
+    height: 85vh; 
+    overflow: hidden; /* Hides content that overflows the element's box and prevents horizontal scrollbars */
+    margin-bottom: 3rem;
+	display: flex;
+	align-items: flex-end; /* Push content further down */
+    justify-content: flex-end; /* Push content to the right */
+    padding: 0 5% 350px 5%;
+}
+#welcome_pic{
+	position: absolute; /* Positions freely inside its positioned parent without affecting other elements */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cropping allows the image to fill the entire frame without distortion */
+    filter: brightness(0.6);  /* Darkens the element (0.6 = 60% brightness) so text over it stands out */
+    z-index: 1;
 }
 
-.welcoming h5 {
-  top: 105px; /* Nằm ngay dưới h1, vẫn ở phần trống phía trên */
-  line-height: 1.5;
+.container{
+	max-width: 1140px;       
+    margin: 0 auto;          
+    padding: 28px 0;
 }
-.awareness {
+
+#intro{
+	text-align: center;
+	padding: 0 0 100px;
+	margin: 30px 100px 20px 100px;
+}
+
+.awareness{
     width: 100%;
     background-color: #264c00; 
     padding: 36px 0;
@@ -78,84 +78,91 @@ h4{
 #section2{
 	margin-bottom: 30px;
 }
-.section-inner {
+.section-inner{
     max-width: 1140px;
     margin: 0 auto;
     padding: 0 32px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; /* Distributes items evenly along the main axis with equal space between them */
     gap: 5rem;
 }
-.section-inner .text-content {
+.section-inner .text-content{
     flex: 1;
 }
 .section-inner img {
     width: 42%;
     max-width: 480px;
     height: 280px;
-    object-fit: cover;
-    border-radius: 8px;
+    object-fit: cover; /* Scales and crops the image to fill its container without distortion */
+    border-radius: 8px; /* Rounds the corners of the element by 8px */
 }
-
-@media (max-width: 768px) {
-    .section-inner {
-        flex-direction: column;
+.headers{
+	margin-bottom: 20px;
+	font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.45rem;
+}
+@media (max-width: 768px){
+    .section-inner{
+        flex-direction: column; /* Stacks flex items vertically from top to bottom */
         padding: 0 16px;
     }
-
-    #section2 .section-inner {
-        flex-direction: column-reverse; /* Giữ chữ ở trên, ảnh ở dưới trên mobile nếu muốn */
-    }
-
-    .section-inner img {
+    .section-inner img{
         width: 100%;
         height: 220px;
     }
 }
-#section3 {
+
+#section3{
     margin-top: 2.5rem;
     margin-bottom: 2rem;
 }
+#state{
+	font-weight: 800;
+    letter-spacing: 0.4px;
+    margin-bottom: 0.75rem;
+}
+.para{
+	line-height: 1.65;
+    margin-bottom: 0;
+}
 
-#section4 {
+#section4{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr); /* Creates 3 equal-width grid columns using fractional units */
     gap: 1.75rem;
     margin: 2.5rem 0 4rem;
-    align-items: stretch;
+    align-items: stretch; /* Stretches flex or grid items to match the height of the tallest item in the row*/
 }
-#section4 h4 {
-    grid-column: 1 / -1;
+#section4 h4{
+    grid-column: 1 / -1; /* Spans the element across all columns from the first track to the end */
     margin-bottom: 0.5rem;
+	font-weight: bold;
 }
 #first, #second, #third{
 	padding-left: 30px;
 }
-.pillar-card {
+.pillar-card{
     background-color: #ffffff;
-    border: 1px solid rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.08); /* Adds a subtle 1px semi-transparent dark border (8% opacity) for soft separation */
     border-radius: 14px;
     padding: 1.15rem;
     display: flex;
     flex-direction: column;
     height: 100%;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
-.pictures {
+.pictures{
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: contain; /* Scales the entire image to fit inside its box while preserving aspect ratio (may leave empty space) */
     padding: 8px;
     display: block;
 }
-.pictures:hover {
-    transform: translateY(-4px); 
-}
-.pillar-img-wrap {
+.pillar-img-wrap{
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 4 / 3; /* Sets a 4:3 width-to-height aspect ratio on the element */
     background-color: #f8f9f7;
     border-radius: 10px;
     overflow: hidden;
@@ -164,37 +171,32 @@ h4{
     align-items: center;
     justify-content: center;
 }
-.headers {
-    font-size: 1.1rem;
-    font-weight: 700;
-    margin-bottom: 0.45rem;
-}
-.pillar-card p {
+.pillar-card p{
     font-size: 0.94rem;
     line-height: 1.6;
     margin-bottom: 1.1rem;
 }
-.explore-group {
-    margin-top: auto;
+.explore-group{
+    margin-top: auto; /* Pushes the element to the bottom */
     display: flex;
     flex-direction: column;
     gap: 0.4rem;
 }
-.explore-link {
-    display: inline-block;
+.explore-link{
+    display: inline-block; /* Keeps the element inline on the same line while allowing width, height, and vertical spacing */
     text-decoration: none;
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.4px;
     color: #1b6b3a;
-    transition: transform 0.2s ease, color 0.2s ease;
+    transition: transform 0.2s ease, color 0.2s ease; /* ease (timing function) */
 }
-.explore-link:hover {
+.explore-link:hover{
     color: #114726;
     transform: translateX(4px);
 }
-@media (max-width: 768px) {
-    #section4 {
+@media (max-width: 768px){
+    #section4{
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
@@ -206,69 +208,45 @@ h4{
 #fact{
 	padding-top: 40px;
 }
-#section6 {
+.smallcap{
+	margin: 20px 0 0 70px;
+	font-size: 14px;
+	text-align: center;
+}
+
+#section6{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2.5rem;
     margin: 3rem 0;
 }
-
-#ireland, #global {
+#ireland, #global{
     border: 1px solid #dee2e6;
     padding: 2rem;
     border-radius: 8px;
     text-align: center;
 	background-color: #eff5ef;
 }
-
-.statistics {
+.statistics{
     font-size: 3rem;
     font-weight: bold;
     color: #198754; 
     margin: 1rem 0;
 }
-@media (max-width: 768px) {
-    #section4, #section6 {
+@media (max-width: 768px){
+    #section4, #section6{
         grid-template-columns: 1fr; /* one column on mobile phone */
     }
 }
-.pictures{
-	width: 80%;
-    height: 80%;
-}
-#intro{
-	text-align: center;
-	padding: 0 0 100px;
-	margin: 30px 100px 20px 100px;
-}
-.heading{
-	text-align: center;
-	padding: 130px 0 130px;
-}
 
-#state{
-	font-weight: 800;
-    letter-spacing: 0.4px;
-    margin-bottom: 0.75rem;
-}
-.para{
-	line-height: 1.65;
-    margin-bottom: 0;
-}
 #image{
 	width: 100%;
 }
-.smallcap{
-	margin: 20px 0 0 70px;
-	font-size: 14px;
-	text-align: center;
-}
-a{
-	text-decoration: none;
-	color: #1b6b3a;
-}
-a:hover {
-    color: #114726;
+.ending{       
+    margin: 0 auto;          
+    padding: 20px 32px;
+	background-color: white;
+	width: 100%
 }
 #section7{
 	max-width: 1140px;
@@ -276,4 +254,25 @@ a:hover {
     padding: 0 32px;
 	font-family: "Jost", sans-serif;
 	text-align: center;
+}
+
+a{
+	text-decoration: none;
+	color: #1b6b3a;
+}
+a:hover{
+    color: #114726;
+}
+
+#scrollUp{
+    margin-top: 12px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #198754;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer; /* Changes the mouse cursor to a pointer hand on hover to indicate a clickable element */
+    box-shadow: 0 4px 10px rgba(25, 135, 84, 0.25);
 }
