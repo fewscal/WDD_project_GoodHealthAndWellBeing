@@ -236,7 +236,7 @@ select:focus{  /* Applies when the field is actively focused (clicked or tabbed 
   margin-right: auto;
   color: #D9D9D9;
 }
-#classify{
+#section3 #classify{
 	font-size: 15px;
 	color: #ffffff;
 }
