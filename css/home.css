@@ -6,6 +6,10 @@
   font-style: normal;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 h1{
 	color: #1a3300;
 	font-weight: bold;
