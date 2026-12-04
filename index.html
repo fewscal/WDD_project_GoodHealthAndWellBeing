@@ -15,6 +15,7 @@
 		<link rel="stylesheet" href="css/home.css">
 	</head>
 	<body>
+	
 		<!-- This is navbar and it should look the same on every page -->
 		<nav class="navbar navbar-expand-lg bg-body-tertiary">
 			<div class="container-fluid">
@@ -58,16 +59,19 @@
 				</div>
 			</div>
 		</nav>
+		
 		<!-- This part is the main content on each page -->
 		<main>
-			<div class="heading">
-				<h1> Your Health, Your Well-being, Your Future. </h1>
+			<div class="heading"> <!-- The slogan -->
+				<h1 id="main-heading" onmouseover="enlargeHeading()" onmouseout="resetHeading()"> 
+				Your Health, Your Well-being, Your Future. 
+				</h1>
 			</div>
 			<div class="welcoming">
 				<img src="images/pic1.jpg" alt="welcome pic" id="welcome_pic">
 				<div class="hero-content">
-					<h2>Welcome to SDG-3</h2>
-					<h5>This is a student project aiming to support UN Sustainable Development Goal 3: Good Health and Well-being. Discover practical ways to build healthier habits and create a better balance in everyday life.</h5>
+					<h2> Welcome to SDG-3 </h2>
+					<h5> This is a student project aiming to support UN Sustainable Development Goal 3: Good Health and Well-being. Discover practical ways to build healthier habits and create a better balance in everyday life. </h5>
 				</div>
 			</div>
 			<div class="container">
@@ -76,29 +80,27 @@
 				<div id="intro">
 					<h3> The definition of good health and well-being </h3>
 					<br>
-					<p> Health is the foundation for everything else we do. So what does Good Health actually mean?</p>
-					
+					<p>Health is the foundation for everything else we do. So what does Good Health actually mean?</p>
 					<p>"Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity."</p> 
+					<!-- Link to source -->
 					<a target="_blank" rel="noopener noreferrer" href="https://www.who.int/about/governance/constitution">(Source: WHO – Constitution)</a>
-
-					<p>Having a good health is about more than avoiding illness. It means looking after your body, your mind and your relationships. When we sleep well, eat well, stay active and have people to lean on, we have more energy to study, work and enjoy life. Small habits built early can protect our health for years to come. </p>
-					
-					
+					<p> Having a good health is about more than avoiding illness. It means looking after your body, your mind and your relationships. When we sleep well, eat well, stay active and have people to lean on, we have more energy to study, work and enjoy life. Small habits built early can protect our health for years to come. </p>
 				</div>
 			</div>
+				
 				<!-- The importance of good health and raise awareness -->
 				<div class="awareness">
+				
 					<div id="section1">
 						<div class="section-inner">
 							<div class="text-content">
-								<h3 class="headers">YOUR HEALTH MATTERS</h3>
+								<h3 class="headers"> YOUR HEALTH MATTERS </h3>
 								<p>Many health problems can be solved through awareness, prevention and access to appropriate healthcare. Building healthy habits today can help improve quality of life in the future. Therefore, it is important to take action and take good care of both your mental and physical health right now!</p>
 							</div>
 							<img src="images/pic2.jpg" alt="importance">
 						</div>
 					</div>
 
-					<!-- Section 2: Nền tràn toàn màn hình, đảo chiều trái/phải -->
 					<div id="section2">
 						<div class="section-inner">
 							<img src="images/pic3.jpg" alt="motivate">
@@ -109,45 +111,49 @@
 						</div>
 					</div>
 				</div>
-				<!-- The current state of the community's health -->
+		
 			<div class="container">
+			
+				<!-- The current state of the community's health -->
 				<div id="section3">
-					<h3 id="state">THE STATE OF OUR HEALTH</h3>
+					<h3 id="state"> THE STATE OF OUR HEALTH </h3>
 						<p class="para">How healthy are we really? Behind our daily routines are patterns that reveal serious challenges facing communities around the world. From mental health concerns and physical inactivity to lifestyle-related health risks, understanding these trends can help us recognise where change is needed.<br>
 						Let's take a closer look at what the latest health research tells us.</p>
 				</div>
 
-				<div id="section4">
-					<h4>Three pillars of well-being</h4>
 
+				<!-- Three aspects of Health -->
+				<div id="section4">
+					<h4> Three pillars of well-being </h4>
+					<!-- The first card -->
 					<div id="first" class="pillar-card">
 						<div class="pillar-img-wrap">
-							<img class="pictures" src="images/pic4.jpg" alt="mental">
+							<img class="pictures" src="images/pic4.jpg" alt="mental" id="pic-mental" onmouseover="liftPicMental()" onmouseout="resetPicMental()">
 						</div>
-						<h5 class="headers">Mental Health</h5>
+						<h5 class="headers"> Mental Health </h5>
 						<p>Understand your emotions, manage stress and build healthy relationships. Your mental well-being matters just as much as your physical health.</p>
 						<div class="explore-group">
 							<a href="mental.html" class="explore-link">EXPLORE MORE &rarr;</a>
 						</div>
 					</div>
-
+					<!-- The second card -->
 					<div id="second" class="pillar-card">
 						<div class="pillar-img-wrap">
-							<img class="pictures" src="images/pic5.jpg" alt="physical">
+							<img class="pictures" src="images/pic5.jpg" alt="physical" id="pic-physical" onmouseover="liftPicPhysical()" onmouseout="resetPicPhysical()">
 						</div>
-						<h5 class="headers">Physical Health</h5>
+						<h5 class="headers"> Physical Health </h5>
 						<p>Keep your body healthy through regular movement, balanced nutrition, preventive healthcare and sufficient rest.</p>
 						<div class="explore-group">
 							<a href="exercise.html" class="explore-link">EXPLORE MORE (EXERCISE) &rarr;</a>
 							<a href="diet.html" class="explore-link">EXPLORE MORE (DIET) &rarr;</a>
 						</div>
 					</div>
-
+					<!-- The third card -->
 					<div id="third" class="pillar-card">
 						<div class="pillar-img-wrap">
-							<img class="pictures" src="images/pic6.jpg" alt="lifestyle">
+							<img class="pictures" src="images/pic6.jpg" alt="lifestyle" id="pic-lifestyle" onmouseover="liftPicLifestyle()" onmouseout="resetPicLifestyle()">
 						</div>
-						<h5 class="headers">Healthy Lifestyle</h5>
+						<h5 class="headers"> Healthy Lifestyle </h5>
 						<p>Create sustainable routines around sleep, social connections, recreation and everyday choices.</p>
 						<div class="explore-group">
 							<a href="lifestyle.html" class="explore-link">EXPLORE MORE &rarr;</a>
@@ -155,6 +161,7 @@
 					</div>
 				</div>
 
+				<!-- Facts and figures about the current Health status -->
 				<div id="section5">
 					<h4 id="fact"> Health Facts & Figures </h4>
 					<br>
@@ -162,31 +169,31 @@
 					<p class="smallcap">Latest findings from Ireland and around the world.</p>
 				</div>
 				
+				<!-- Add some statistic -->
 				<div id="section6">
 					<div id="ireland">
 						<h5> 01/IRELAND </H5>
-						<h4 class="statistics"> 12,8% </h4>
+						<h4 id="stat-ireland" class="statistics" onmouseover="highlightStatIreland()" onmouseout="resetStatIreland()"> 12,8% </h4>
 						<h6> Young women's mental health </h6>
 						<p> "Younger respondents reported higher rates of poor general mental health. Females aged 15 to 24 years had the highest prevalence, with one in eight (12.8%) rating their mental health as bad or very bad." </p>
 						<a target="_blank" rel="noopener noreferrer" href="https://www.cso.ie/en/releasesandpublications/ep/p-ihsmr/irishhealthsurvey-mainresults2025/keyfindings/"> Read the full report </a>
 					</div>
 					<div id="global">
 						<h5> 02/GLOBAL </H5>
-						<h4 class="statistics"> 31% </h4>
+						<h4 id="stat-global" class="statistics" onmouseover="highlightStatGlobal()" onmouseout="resetStatGlobal()"> 31% </h4>
 						<h6> Physical inactivity worldwide </h6>
 						<p> "New data show that nearly one third (31%) of adults worldwide, approximately 1.8 billion people, did not meet the recommended levels of physical activity in 2022. The findings point to a worrying trend of physical inactivity among adults, which has increased by about 5 percentage points between 2010 and 2022." </p>
 						<a target="_blank" rel="noopener noreferrer" href="https://www.who.int/news/item/26-06-2024-nearly-1.8-billion-adults-at-risk-of-disease-from-not-doing-enough-physical-activity/"> Read the full report </a>
 					</div>
-				</div>
-				
+				</div>	
 			</div>
+			
+			<!-- Another picture -->
 			<img src="images/images.png" alt="health&wellbeing" id="image">
 			<div class="ending">	
 				<div id="section7">
 					<p> Good health and well-being are essential for individuals and communities. However, access to healthcare, disease prevention and mental health support remains a challenge in many parts of the world.<br>
-					
 					The United Nations recognises this through Sustainable Development Goal 3 (SDG 3), which aims to ensure healthy lives and promote well-being for everyone at every age by 2030.<br>
-					
 					Achieving this goal requires awareness, prevention, accessible healthcare and collective action.
 					<a target="_blank" rel="noopener noreferrer" href="https://globalgoals.org/goals/3-good-health-and-well-being/"> Source: United Nations – SDG 3 </a></p>
 				</div>
@@ -243,6 +250,8 @@
 					<p class="copyright">
 						&copy; 2026 Good Health and Well-being. All rights reserved.
 					</p>
+					<!-- Scroll up button added by Nhung -->
+					<button type="button" id="scrollUp" onclick="scrollToTop()">Back to Top ↑</button>
 
 				</div>
 

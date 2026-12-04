@@ -2,16 +2,16 @@
 //FORM 1: BMI CALCULATOR
 const form = document.getElementById("calculator");
 const resultDiv = document.getElementById("bmi-result");
-// Lắng nghe sự kiện khi người dùng bấm nút Submit (Calculate BMI)
+// Listen for the event when the user clicks the Submit button (Calculate BMI)
 form.addEventListener("submit", function(event) {
-	// Ngăn trình duyệt tự động tải lại trang khi bấm nút submit
+	// Prevent the browser from automatically reloading the page when the submit button is clicked
     event.preventDefault();
-	// 1. Lấy giá trị từ các ô nhập liệu
+	// 1. Get values ​​from input values
     var ageRaw = document.getElementById("bmi-age").value;
     var heightRaw = document.getElementById("height").value;
     var weightRaw = document.getElementById("weight").value;
     var ethnicity = document.getElementById("ethnicity").value;
-	// Kiểm tra các mục bắt buộc (Age, Height, Weight)
+	// Check the required values (Age, Height, Weight)
     if (ageRaw === "") {
         resultDiv.innerHTML = "<p>Please enter your age.</p>";
         return;
@@ -27,7 +27,7 @@ form.addEventListener("submit", function(event) {
     var age = parseInt(ageRaw, 10);
     var heightCm = parseFloat(heightRaw);
     var weightKg = parseFloat(weightRaw);
-	// Kiểm tra giới hạn tuổi 18+ và các khoảng hợp lệ
+	// Check age limits
     if (isNaN(age) || age < 18) {
         resultDiv.innerHTML = "<p>You must be 18+ to use this calculator.</p>";
         return;
@@ -36,15 +36,15 @@ form.addEventListener("submit", function(event) {
         resultDiv.innerHTML = "<p>Please enter a valid age between 18 and 120.</p>";
         return;
     }
-	// 2. Tính chỉ số BMI: Cân nặng (kg) / (Chiều cao (m) * Chiều cao (m))
+	// 2. Calculate BMI: Weight (kg) / (Height (m) * Height (m))
 	var heightM = heightCm / 100;
     var bmi = weightKg / (heightM * heightM);
-	// Làm tròn BMI đến 1 chữ số thập phân (ví dụ: 18.75 -> "18.8")
+	// Round the BMI to one decimal place
     var bmiRounded = bmi.toFixed(1);
-	// 3. Phân loại tình trạng sức khỏe dựa trên chỉ số BMI
+	// 3. Classifying health status based on BMI
     var status = "";
     var advice = "";
-	// Lưu ý: Người châu Á (Asian) thường có ngưỡng thừa cân thấp hơn một chút (từ 23.0)
+	// Note: For Asians, the threshold for being overweight is slightly lower (starting at 23.0)
     if (ethnicity === "asian") {
         if (bmi < 18.5) {
             status = "Underweight";
@@ -60,7 +60,7 @@ form.addEventListener("submit", function(event) {
             advice = "It is recommended to consult a healthcare professional for a tailored health plan.";
         }
     } else {
-		// Chuẩn WHO chung cho các nhóm khác
+		// Common WHO standards for other groups
         if (bmi < 18.5) {
             status = "Underweight";
             advice = "You should eat a more nutrient-dense diet to gain healthy weight.";
@@ -75,7 +75,7 @@ form.addEventListener("submit", function(event) {
             advice = "It is recommended to consult a healthcare professional for a tailored health plan.";
         }
     }
-	// 4. Hiển thị kết quả ra thẻ <div id="bmi-result">
+	// 4. Display the results <div id="bmi-result">
     resultDiv.innerHTML =
         "<h5>Your BMI Result: " + bmiRounded + "</h5>" +
         "<p><strong>Status:</strong> " + status + "</p>" +
@@ -99,7 +99,7 @@ if (helpForm) {
         var address = document.getElementById("address").value.trim();
         var problem = document.getElementById("problem").value.trim();
 
-        // Hàm phụ nhỏ để in thông báo lỗi nếu có #help-message, hoặc alert nếu chưa tạo thẻ đó
+        // Small helper function to print error messages
         function showError(text) {
             if (helpMessage) {
                 helpMessage.innerHTML = "<p>" + text + "</p>";
@@ -108,7 +108,7 @@ if (helpForm) {
             }
         }
 
-        // 1. Kiểm tra nhập đầy đủ thông tin
+        // 1. Check that all information has been entered
         if (firstName === "" || lastName === "") {
             showError("Please enter both your first and last name.");
             return;
@@ -138,20 +138,25 @@ if (helpForm) {
             return;
         }
 
-        // 2. Kiểm tra tuổi 18+
+        // 2. Age verification (18+)
         var age = parseInt(ageRaw, 10);
         if (isNaN(age) || age < 18) {
             showError("You must be 18 or older to submit this form.");
             return;
         }
 
-        // Xóa thông báo lỗi cũ (nếu trước đó từng báo lỗi)
+        // Clear any previous error messages (if an error was reported earlier)
         if (helpMessage) {
             helpMessage.innerHTML = "";
         }
 
-        // 3. Hiện alert xác nhận bản demo và xóa trắng form
+        // 3. Display a confirmation alert for the demo version and reset the form.
         alert("Thank you for trying our demo. Nothing has been sent or saved. If you need support, see the services below.");
         helpForm.reset();
     });
+}
+
+// 	BUTTON TO SCROLL UP 
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
