@@ -2,18 +2,20 @@
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
-		<title>Home Page</title>
+		<title>Diet</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="author" content="Ethan Burke">
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 		<link rel="stylesheet" href="css/physical.css">
-		<script src="js/physical.js"></script>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 	</head>
 	<body>
 		<!-- This is navbar and it should look the same on every page -->
-		<nav class="navbar navbar-expand-lg bg-body-tertiary">
+		<nav class="navbar navbar-expand-lg">
 			<div class="container-fluid">
-				<a class="navbar-brand" href="index.html">Our Website Name</a>
+				<a class="navbar-brand" href="index.html">SDG-3</a>
 				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 					<span class="navbar-toggler-icon"></span>
 				</button>
@@ -55,83 +57,145 @@
 		</nav>
 		<!-- This part is the main content on each page -->
 		<main>
-			<div class="container">
-				<div class="row">
+			<div class="container"> <!-- Split into 3 columns in 1 row to have the pics side by side -->
+				<div class="row g-5 mt-4 align-items-center">
 					<div class="col-sm image">
-						<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
+						<img src="images/vegetables.jpg" class="img-fluid rounded">
 					</div>
-					<div class="col-sm image me-sm-5">
-						<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
-					</div>
+					<div class="col vs">VS</div>
 					<div class="col-sm image">
-						<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
-					</div>
-					<div class="col-sm image">
-						<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
+						<img src="images/junk.jpg" class="img-fluid rounded">
 					</div>
 				</div>
 			</div>
 		<br><br><br>
+		<!-- follows the idea of a 2x2 square, using 2 row with 2 columns in each -->
 		<div class="container diet">
 			<div class="row">
-				<div class="col-md-6">
-					<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
+				<div class="col-md-6 image"> <!-- md-6 to make sure the space taken up by the image and text respectively are equal as they need to add to equal 12-->
+					<img src="images/nerd.jpg" class="img-fluid rounded">
 				</div>
 				<div class="col-md-6">
-					Lorem ipsum dolor sit amet consectetur adipiscing elit. Ex sapien vitae pellentesque sem placerat in id. Pretium tellus duis convallis tempus leo eu aenean. Urna tempor pulvinar vivamus fringilla lacus nec metus. Iaculis massa nisl malesuada lacinia integer nunc posuere. Semper vel class aptent taciti sociosqu ad litora. Conubia nostra inceptos himenaeos orci varius natoque penatibus. Dis parturient montes nascetur ridiculus mus donec rhoncus. Nulla molestie mattis scelerisque maximus eget fermentum odio. Purus est efficitur laoreet mauris pharetra vestibulum fusce.Lorem ipsum dolor sit amet consectetur adipiscing elit. Ex sapien vitae pellentesque sem placerat in id. Pretium tellus duis convallis tempus leo eu aenean. Urna tempor pulvinar vivamus fringilla lacus nec metus. Iaculis massa nisl malesuada lacinia integer nunc posuere. Semper vel class aptent taciti sociosqu ad litora
+					<h3>The Foundations</h3>
+					<p>
+					So many people take on the viewpoint of different diets and eating styles, yet many forget that to even be in a position of "specialising" your diet, you must lock down the basics first.
+					<br>
+					Firstly, making sure you're meeting your basic energy needs. Generally, many people would be considered to be eating their "maintenance", meaning they eat the same amount of calories they burn. This ensures that they neither gain nor lose weight. (Below you can estimate your estimated energy output (TDEE)
+					<br>
+					Secondly, hitting the minimum protein requirement for their respective weight. Generally, the minimum is about 0.8g/kg, and 23% of adults between 18-64 in Ireland fail to even meet that. (An ideal amount of protein for muscle retention/gain is around 1.2g/kg for adults)
+					<br>
+					Lastly, eating a balanced diet consisting of sufficient micronutrient sources to allow the body to perform optimally. This includes basic things like calcium, potassium, vitamin C, vitamin D, among others.
+					</p>
 				</div>
 			</div>
 			<div class="row">
-				<div class="col-md-6">
-					Lorem ipsum dolor sit amet consectetur adipiscing elit. Ex sapien vitae pellentesque sem placerat in id. Pretium tellus duis convallis tempus leo eu aenean. Urna tempor pulvinar vivamus fringilla lacus nec metus. Iaculis massa nisl malesuada lacinia integer nunc posuere. Semper vel class aptent taciti sociosqu ad litora. Conubia nostra inceptos himenaeos orci varius natoque penatibus. Dis parturient montes nascetur ridiculus mus donec rhoncus. Nulla molestie mattis scelerisque maximus eget fermentum odio. Purus est efficitur laoreet mauris pharetra vestibulum fusce.Lorem ipsum dolor sit amet consectetur adipiscing elit. Ex sapien vitae pellentesque sem placerat in id. Pretium tellus duis convallis tempus leo eu aenean. Urna tempor pulvinar vivamus fringilla lacus nec metus. Iaculis massa nisl malesuada lacinia integer nunc posuere. Semper vel class aptent taciti sociosqu ad litora
+				<div class="col-md-6 image">
+					<h3>Why Carbs Matter</h3>
+					<p>
+					I believe that many people disregard carbohydrates as a dangerous nutrient and something to avoid, although the reality is the opposite. Carbs are arguably the most important thing for humans to consume (hence why they are a macronutrient), and serve as the main source of energy for our bodies. Standard recommendations for carbohydrate consumption fall within the 200g-300g range, although if one is active, or participating in high-endurance, high-energy output exercises, that can increase to 500g+. Below are some of the most ideal carbohydrate sources available.
+					</p>
 				</div>
-				<div class="col-md-6">
-					<img src="images/placeholderGuts.jpg" class="img-fluid rounded" alt="Placeholder">
+				<div class="col-md-6 image">
+					<img src="images/battery.jpg" class="img-fluid rounded">
 				</div>
 			</div>
-		</div>	
-		<div class="container mt-5">
+		</div>
+		<br><br><br> <!-- breaks for spacing and less clutter -->		
+		<div class="container-fluid mt-5 px-4">
 			<div class="row g-5">
-				<div class="col-md-6">
-					<h4>What is TDEE?</h4>
-						<p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor sit amet consectetur adipiscing elit quisque faucibus.</p>
+				<div class="col-md-5 px-5">
+					<h3>What is TDEE?</h3>
+						<p>Total Daily Energy Expenditure (TDEE), is the total amount of calories "burned" throughout a day. Everybody has a Basal Metabolic Rate (BMR), that accounts for calories burned regardless of extra expenditure through activities or exercising, in other words, the amount of calories burned by basically just existing (breathing, thinking, blood circulation). To estimate your TDEE, you can use the calculator below!</p>
+						
+					<br><br><br><br><br> <!-- space everything out again -->
 					<form>
-						<div class="card">
+						<div class="card" id="tdeeCard">
 							<label>Height (cm)</label>
-							<input class="form-control" type="number" placeholder="170cm">
+							<input class="form-control" type="number" id="height" placeholder="170cm">
 							
 							<label>Weight (kg)</label>
-							<input class="form-control" type="number" placeholder="65kg">
+							<input class="form-control" type="number" id="weight" placeholder="65kg">
 							
 							<label>Age</label>
-							<input class="form-control" type="number" placeholder="20">
+							<input class="form-control" type="number" id="age" placeholder="20">
 							
 							<div class="mb-3">
 								<div class="form-check form-check-inline">
-								  <input class="form-check-input" type="radio" name="gender" id="inlineRadio1" value="male">
+								  <input class="form-check-input" type="radio" name="gender" id="male" value="male">
 								  <label class="form-check-label" for="inlineRadio1">Male</label>
 								</div>
 								
 								<div class="form-check form-check-inline">
-								  <input class="form-check-input" type="radio" name="gender" id="inlineRadio2" value="female">
+								  <input class="form-check-input" type="radio" name="gender" id="female" value="female">
 								  <label class="form-check-label" for="inlineRadio2">Female</label>
 								</div>
 							</div>
-						<button type="submit">Submit</button>
+							<label>Activity level</label>
+							<select class="form-select" id="activity">
+								<option selected>...</option>
+								<option value="1.2">Sedentary</option>
+								<option value="1.375">Light</option>
+								<option value="1.55">Moderate</option>
+								<option value="1.725">Active</option>
+								<option value="1.9">Very active</option>
+							</select>
+							<button type="button" id="calculateButton">Calculate</button>
 						</div>
+						<br>
+						<p id="result"></p>
 					</form>
-		
-		
-		
-		
-		
-		
-		
-		
-		
+				</div>
+				
+				<div class="col-md-6">
+					<div class="row mealSuggestion">
+						<div class="col-6 image"> <!-- spacing between the following 3 images and texts were weird, hence the 6 for images and 5 for texts -->
+							<img src="images/honey.jpg" class="img-fluid rounded">
+						</div>
+						<div class="col-5">
+							<ul>
+								<li>Almost pure carbs (82g/100g)</li>
+								<li>Easily digested</li>
+								<li>Convenient to eat</li>
+								<li>Tastes amazing</li>
+							</ul>
+						</div>
+					</div>
+					<br><br>
+					<div class="row mealSuggestion">
+						<div class="col-6 image">
+							<img src="images/potato.jpg" class="img-fluid rounded">
+						</div>
+						<div class="col-5">
+							<ul>
+								<li>Most satiating food available</li>
+								<li>Offers many micronutrients (potassium, vitamin C, fibre)</li>
+								<li>Eliminates cravings</li>
+								<li>Also tastes amazing</li>
+							</ul>
+						</div>
+					</div>
+					<br><br>
+					<div class="row mealSuggestion">
+						<div class="col-6 image">
+							<img src="images/fruit.jpg" class="img-fluid rounded">
+						</div>
+						<div class="col-5">
+							<ul>
+								<li>So much variety</li>
+								<li>Convenient to carry and eat</li>
+								<li>Cheap and can be added to complement to other foods</li>
+								<li>Also also tastes amazing</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+<br>
+
+				</div>
+				
 			</div>
-		</div>
 		</main>
+		<br>
 		<!-- The footer for sources, copyright, disclaimer or author line -->
 		<footer>
 			<div class ="footer site">
@@ -148,9 +212,10 @@
 						<p>Sources</p>
 					</div>
 				<p class="text-center mb-0">Copyright</p>
-			
+			</div>
 			</div>
 		</footer>
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+	<script src="js/tdee.js"></script>
 	</body>
 </html>
