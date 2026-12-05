@@ -1,9 +1,11 @@
 
 //FORM 1: BMI CALCULATOR
 const form = document.getElementById("calculator");
-const resultDiv = document.getElementById("bmi-result");
+const resultBMI = document.getElementById("bmi-result");
+
 // Listen for the event when the user clicks the Submit button (Calculate BMI)
 form.addEventListener("submit", function(event) {
+	
 	// Prevent the browser from automatically reloading the page when the submit button is clicked
     event.preventDefault();
 	// 1. Get values ​​from input values
@@ -11,39 +13,46 @@ form.addEventListener("submit", function(event) {
     var heightRaw = document.getElementById("height").value;
     var weightRaw = document.getElementById("weight").value;
     var ethnicity = document.getElementById("ethnicity").value;
+	
 	// Check the required values (Age, Height, Weight)
     if (ageRaw === "") {
-        resultDiv.innerHTML = "<p>Please enter your age.</p>";
+        resultBMI.innerHTML = "<p>Please enter your age.</p>";
         return;
     }
     if (heightRaw === "") {
-        resultDiv.innerHTML = "<p>Please enter your height (cm).</p>";
+        resultBMI.innerHTML = "<p>Please enter your height (cm).</p>";
         return;
     }
     if (weightRaw === "") {
-        resultDiv.innerHTML = "<p>Please enter your weight (kg).</p>";
+        resultBMI.innerHTML = "<p>Please enter your weight (kg).</p>";
         return;
     }
-    var age = parseInt(ageRaw, 10);
+    
+	var age = parseInt(ageRaw, 10);
     var heightCm = parseFloat(heightRaw);
     var weightKg = parseFloat(weightRaw);
+	
 	// Check age limits
     if (isNaN(age) || age < 18) {
-        resultDiv.innerHTML = "<p>You must be 18+ to use this calculator.</p>";
+        resultBMI.innerHTML = "<p>You must be 18+ to use this calculator.</p>";
         return;
     }
     if (age > 120) {
-        resultDiv.innerHTML = "<p>Please enter a valid age between 18 and 120.</p>";
+        resultBMI.innerHTML = "<p>Please enter a valid age between 18 and 120.</p>";
         return;
     }
+	
 	// 2. Calculate BMI: Weight (kg) / (Height (m) * Height (m))
 	var heightM = heightCm / 100;
     var bmi = weightKg / (heightM * heightM);
+	
 	// Round the BMI to one decimal place
     var bmiRounded = bmi.toFixed(1);
+	
 	// 3. Classifying health status based on BMI
     var status = "";
     var advice = "";
+	
 	// Note: For Asians, the threshold for being overweight is slightly lower (starting at 23.0)
     if (ethnicity === "asian") {
         if (bmi < 18.5) {
@@ -60,6 +69,7 @@ form.addEventListener("submit", function(event) {
             advice = "It is recommended to consult a healthcare professional for a tailored health plan.";
         }
     } else {
+		
 		// Common WHO standards for other groups
         if (bmi < 18.5) {
             status = "Underweight";
@@ -75,12 +85,11 @@ form.addEventListener("submit", function(event) {
             advice = "It is recommended to consult a healthcare professional for a tailored health plan.";
         }
     }
+	
 	// 4. Display the results <div id="bmi-result">
-    resultDiv.innerHTML =
-        "<h5>Your BMI Result: " + bmiRounded + "</h5>" +
-        "<p><strong>Status:</strong> " + status + "</p>" +
-        "<p>" + advice + "</p>";
+    resultBMI.innerHTML = "<h5>Your BMI Result: " + bmiRounded + "</h5>" + "<p><strong>Status:</strong> " + status + "</p>" + "<p>" + advice + "</p>";
 });
+
 
 //FORM 2: CONSULTATION REQUEST
 var helpForm = document.getElementById("getHelp");
@@ -155,6 +164,7 @@ if (helpForm) {
         helpForm.reset();
     });
 }
+
 
 // 	BUTTON TO SCROLL UP 
 function scrollToTop() {
